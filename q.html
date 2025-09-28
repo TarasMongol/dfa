@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let minus = (a, b) => a - b;
+        let sum = (a, b) => a + b;
+        let mult = (a, b) => a * b;
+        let div = (a, b) => a / b;
+
+        a = parseInt(prompt("Enter a -> "))
+        b = parseInt(prompt("Enter b -> "))
+
+        c = prompt("Enter c -> +,-,*,/ ")
+
+        switch (c) {
+            case "+":
+                document.write("Sum = " + sum(a, b) + "<br>")
+                break;
+            case "-":
+                document.write("Minus = " + minus(a, b) + "<br>");
+                break;
+            case "*":
+                document.write("Multiply = " + mult(a, b) + "<br>");
+                break;
+            case "/":
+                if (b !== 0) {
+                    document.write("Divide = " + div(a, b) + "<br>");
+                } else {
+                    document.write("Error: Division by zero!<br>");
+                }
+                break;
+            default:
+                document.write("Invalid operation!<br>");
+        }
+    </script>
+</body>
+
+</html>
